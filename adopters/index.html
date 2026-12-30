@@ -56,6 +56,7 @@ $(function() {
                                 <ul>
                                 	<li><a href="#benchmarks">Benchmarks for FAIR Signposting</a></li>
                                 	<li><a href="#biblio">Biblio, the Ghent University Academic Bibliography</a></li>
+                                	<li><a href="#botfriendliness">botfriendliness</a></li>
                                 	<li><a href="#chrome">Chrome browser Signposting extension</a></li>
                                 	<li><a href="#ckan">CKAN Signposting extension</a></li>
                                 	<li><a href="#notify">COAR Notify Protocol</a></li>
@@ -169,6 +170,27 @@ link: &lt;http://hdl.handle.net/1854/LU-8762613&gt;
       ; rel="describedby" ; type="application/x-research-info-systems"
                     </code>
                     </pre>
+                </div>
+                
+                
+               <h3><a name="botfriendliness"></a>botfriendliness</h3>
+                <div>
+				<a href="https://patrickhochstenbach.net/git/phochste/botfriendliness">botfriendliness</a> is a tool 
+				that tests how open repository websites treat an honest bot, i.e. a bot that acknowledges it is a bot.
+				For each repository, the tool finds one landing page for a hosted <a href="https://signposting.org/conventions/#scholobject">scholarly object</a>, 
+				requests it with a named agent (<code>botfriendliness/0.1</code>) that honors <a href="https://datatracker.ietf.org/doc/rfc9309/">robots.txt</a>, 
+				and reports whether:
+				<ul>
+				<li>the agent was allowed access,</li>
+				<li>the landing page provides FAIR Signposting links.
+				</ul>
+				No crawling is involved; only a handful of requests are issued per repository, one at a time per host.
+                </div>
+                
+                <div>
+                The <a href="https://patrickhochstenbach.net/git/phochste/botfriendliness">botfriendliness</a> tool is currently used to monitor 
+                <a href="https://patrickhochstenbach.net/botfriendliness/">European institutional repositories</a> registered in <a href="https://graph.openaire.eu/">the OpenAIRE graph</a> and <a href="https://martinklein.cc/botfriendliness/">US data and institutional repositories</a>, 
+                registered in <a href="https://www.re3data.org/">re3data</a> and <a href="https://ird.coar-repositories.org/">COAR's International Repository Directory</a>, respectively.
                 </div>
                 
                     <h3><a name="chrome"></a>Chrome browser Signposting extension</h3>
